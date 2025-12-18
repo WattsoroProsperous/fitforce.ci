@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection Exclusive | FITFORCE</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="assets/logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header scrolled" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="FITFORCE">
+                <span>FITFORCE</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="collection.html" class="nav-link active">
+                    Collection
+                    <span class="nav-badge">NEW</span>
+                </a>
+                <a href="sneakers.html" class="nav-link">Sneakers</a>
+                <a href="vetements.html" class="nav-link">Vêtements</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle" id="cartToggle">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-link">Accueil</a>
+            <a href="collection.html" class="mobile-link active">Collection <span class="badge">NEW</span></a>
+            <a href="sneakers.html" class="mobile-link">Sneakers</a>
+            <a href="vetements.html" class="mobile-link">Vêtements</a>
+        </nav>
+        <div class="mobile-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/2250700000000"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Édition Limitée</span>
+                <h1 class="section-title">Collection Exclusive</h1>
+                <p class="section-desc">Découvrez notre collection signature FitForce. Des pièces uniques à 80 000 FCFA.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Tous</button>
+                <button class="filter-tab" data-filter="homme">Homme</button>
+                <button class="filter-tab" data-filter="femme">Femme</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+            <!-- Survêtement FitForce Noir -->
+            <article class="product-card" data-category="homme"
+                data-product="Survêtement FitForce Noir"
+                data-price="80000"
+                data-category-label="Homme"
+                data-desc="Survêtement premium de notre collection signature. Coupe moderne, tissu respirant de haute qualité. Parfait pour le sport et le lifestyle."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg","assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit ForceVotre boutique incontournable située en Zone 4, rue Paul Langevin, j (5).jpg","assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (6).jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg" alt="Survêtement FitForce Noir">
+                    <span class="product-badge">Exclusif</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Homme</span>
+                    <h3 class="product-name">Survêtement FitForce Noir</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Survêtement FitForce Gris -->
+            <article class="product-card" data-category="homme"
+                data-product="Survêtement FitForce Gris"
+                data-price="80000"
+                data-category-label="Homme"
+                data-desc="Le survêtement iconique FitForce dans une teinte grise élégante. Confort optimal et style streetwear assumé."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (7).jpg","assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (8).jpg","assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (9).jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (7).jpg" alt="Survêtement FitForce Gris">
+                    <span class="product-badge">Exclusif</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Homme</span>
+                    <h3 class="product-name">Survêtement FitForce Gris</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Survêtement FitForce 2025 -->
+            <article class="product-card" data-category="homme"
+                data-product="Survêtement FitForce 2025"
+                data-price="80000"
+                data-category-label="Homme"
+                data-desc="La nouvelle collection 2025 est arrivée! Design innovant et matériaux de dernière génération pour un confort inégalé."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie dallier tendance et performa.jpg","assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d\'allier tendance et performa (1).jpg","assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d\'allier tendance et performa (2).jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d’allier tendance et performa (1).jpg" alt="Survêtement FitForce 2025">
+                    <span class="product-badge new">New 2025</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Homme</span>
+                    <h3 class="product-name">Survêtement FitForce 2025</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Ensemble Sport Bleu Femme -->
+            <article class="product-card" data-category="femme"
+                data-product="Ensemble Sport Bleu"
+                data-price="80000"
+                data-category-label="Femme"
+                data-desc="L'ensemble sport parfait pour les femmes actives. Coupe flatteuse, tissu stretch confortable. Idéal pour le fitness et le quotidien."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !.jpg","assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !  (1).jpg","assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !  (2).jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !.jpg" alt="Ensemble Sport Bleu">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Femme</span>
+                    <h3 class="product-name">Ensemble Sport Bleu</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Ensemble ALO Blanc -->
+            <article class="product-card" data-category="femme"
+                data-product="Ensemble ALO Blanc"
+                data-price="80000"
+                data-category-label="Femme"
+                data-desc="L'ensemble ALO en blanc immaculé. Élégance et performance réunies. Parfait pour le yoga, le pilates ou une sortie casual chic."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙.jpg","assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (1).jpg","assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (2).jpg","assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (3).jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙.jpg" alt="Ensemble ALO Blanc">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Femme</span>
+                    <h3 class="product-name">Ensemble ALO Blanc</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Ensemble Legging Rose -->
+            <article class="product-card" data-category="femme"
+                data-product="Ensemble Legging Rose"
+                data-price="80000"
+                data-category-label="Femme"
+                data-desc="L'ensemble legging tendance en rose. Brassière assortie et legging taille haute. Parfait pour sublimer votre silhouette."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'\''allier tendance et perf.jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'\''allier tendance et perf (1).jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'\''allier tendance et perf (2).jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'\''allier tendance et perf (3).jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'\''allier tendance et perf (4).jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d’allier tendance et perf (2).jpg" alt="Ensemble Legging Rose">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Femme</span>
+                    <h3 class="product-name">Ensemble Legging Rose</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Ensemble Legging Bleu -->
+            <article class="product-card" data-category="femme"
+                data-product="Ensemble Legging Bleu"
+                data-price="80000"
+                data-category-label="Femme"
+                data-desc="L'ensemble legging en bleu profond. Élégant et performant. Le set parfait pour vos séances de sport."
+                data-images='["assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j.jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (1).jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (2).jpg","assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (3).jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j.jpg" alt="Ensemble Legging Bleu">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Femme</span>
+                    <h3 class="product-name">Ensemble Legging Bleu</h3>
+                    <p class="product-price">80 000 FCFA</p>
+                </div>
+            </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title" style="color: white;">Besoin d'aide pour choisir?</h2>
+                <p class="section-desc">Notre équipe est disponible pour vous conseiller sur WhatsApp</p>
+            </div>
+            <div class="section-footer">
+                <a href="https://wa.me/2250700000000" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    Contactez-nous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/logo.jpg" alt="FITFORCE">
+                        <span>FITFORCE</span>
+                    </div>
+                    <p>Streetwear & Sportswear Premium à Abidjan. Zone 4, Rue Paul Langevin, Côte d'Ivoire.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/2250700000000"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="index.html">Accueil</a>
+                    <a href="collection.html">Collection</a>
+                    <a href="sneakers.html">Sneakers</a>
+                    <a href="vetements.html">Vêtements</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="tel:+2250700000000">+225 07 00 00 00 00</a>
+                    <a href="https://wa.me/2250700000000">WhatsApp</a>
+                    <a href="https://instagram.com/fitforce">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FITFORCE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content">
+                <div class="modal-gallery">
+                    <div class="gallery-main">
+                        <img id="modalMainImage" src="" alt="">
+                    </div>
+                    <div class="gallery-thumbs" id="modalThumbs"></div>
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="modal-sizes">
+                        <label>Taille</label>
+                        <div class="sizes-list" id="modalSizes"></div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-full" id="addToCartBtn">
+                            <i class="fas fa-shopping-bag"></i>
+                            Ajouter au panier
+                        </button>
+                        <a href="#" class="btn btn-whatsapp btn-full" id="whatsappBtn">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Votre Panier</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Votre panier est vide</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">0 FCFA</strong>
+            </div>
+            <a href="#" class="btn btn-whatsapp btn-full" id="checkoutBtn">
+                <i class="fab fa-whatsapp"></i>
+                Commander via WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produit ajouté au panier</span>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

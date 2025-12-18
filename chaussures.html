@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers | FitForce</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="page-sneakers">
+    <!-- Cursor Custom -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="FitForce">
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-text">Accueil</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="sold-out.html" class="nav-link">
+                    <span class="nav-text">Exclusif</span>
+                    <span class="nav-badge">HOT</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="chaussures.html" class="nav-link active">
+                    <span class="nav-text">Sneakers</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="vetements.html" class="nav-link">
+                    <span class="nav-text">Vêtements</span>
+                    <span class="nav-indicator"></span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn" id="searchToggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="panier.html" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="menu-btn" id="menuBtn">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <nav class="mobile-nav">
+                <a href="index.html" class="mobile-nav-link">Accueil</a>
+                <a href="sold-out.html" class="mobile-nav-link">
+                    Exclusif <span class="hot-tag">HOT</span>
+                </a>
+                <a href="chaussures.html" class="mobile-nav-link active">Sneakers</a>
+                <a href="vetements.html" class="mobile-nav-link">Vêtements</a>
+            </nav>
+            <div class="mobile-menu-footer">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p>Zone 4, Rue Paul Langevin<br>Abidjan, Côte d'Ivoire</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-content">
+            <button class="search-close" id="searchClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Rechercher</h2>
+            <div class="search-input-wrapper">
+                <input type="text" placeholder="Que cherchez-vous ?" id="searchInput">
+                <button class="search-submit"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header-simple">
+        <div class="container">
+            <div class="page-breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span>/</span>
+                <span>Sneakers</span>
+            </div>
+            <h1 class="page-title-simple">Sneakers</h1>
+            <p class="page-desc-simple">Découvrez notre collection de sneakers authentiques. Nike, Adidas, Jordan, New Balance et plus encore.</p>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar sticky">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Tous</button>
+                <button class="filter-tab" data-filter="nike">Nike</button>
+                <button class="filter-tab" data-filter="adidas">Adidas</button>
+                <button class="filter-tab" data-filter="jordan">Jordan</button>
+                <button class="filter-tab" data-filter="newbalance">New Balance</button>
+                <button class="filter-tab" data-filter="other">Autres</button>
+            </div>
+            <div class="filter-count">
+                <span id="productCount">15</span> produits
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Grid -->
+    <section class="section sneakers-section">
+        <div class="container">
+            <div class="sneakers-grid" id="productsGrid">
+
+                <!-- Nike Air Force 1 -->
+                <article class="sneaker-card" data-category="nike" data-price="45000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag">HOT</span>
+                        <img src="assets/chaussures/nike airforce/cover.jpg" alt="Nike Air Force 1" class="img-1">
+                        <img src="assets/chaussures/nike airforce/1.jpg" alt="Nike Air Force 1" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view" data-images='["assets/chaussures/nike airforce/cover.jpg", "assets/chaussures/nike airforce/1.jpg", "assets/chaussures/nike airforce/2.jpg"]'>
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Nike Air Force 1" data-price="45000" data-image="assets/chaussures/nike airforce/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Nike</span>
+                        <h3 class="sneaker-name">Air Force 1 White</h3>
+                        <div class="sneaker-price">45 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Nike Dunk Low Panda -->
+                <article class="sneaker-card" data-category="nike" data-price="52000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag new">NEW</span>
+                        <img src="assets/chaussures/nice dunk low/cover.jpg" alt="Nike Dunk Low" class="img-1">
+                        <img src="assets/chaussures/nice dunk low/noir/1.jpg" alt="Nike Dunk Low" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Nike Dunk Low Panda" data-price="52000" data-image="assets/chaussures/nice dunk low/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Nike</span>
+                        <h3 class="sneaker-name">Dunk Low Panda</h3>
+                        <div class="sneaker-price">52 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Nike Dunk Low Rose -->
+                <article class="sneaker-card" data-category="nike" data-price="52000">
+                    <div class="sneaker-image">
+                        <img src="assets/chaussures/nice dunk low/rose/cover.jpg" alt="Nike Dunk Low Rose" class="img-1">
+                        <img src="assets/chaussures/nice dunk low/rose/r1.jpg" alt="Nike Dunk Low Rose" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Nike Dunk Low Rose" data-price="52000" data-image="assets/chaussures/nice dunk low/rose/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Nike</span>
+                        <h3 class="sneaker-name">Dunk Low Rose</h3>
+                        <div class="sneaker-price">52 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Nike React Infinity Run -->
+                <article class="sneaker-card" data-category="nike" data-price="65000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag sport">SPORT</span>
+                        <img src="assets/chaussures/nike react infinity run/cover.jpg" alt="Nike React Infinity Run" class="img-1">
+                        <img src="assets/chaussures/nike react infinity run/noir/1.jpg" alt="Nike React Infinity Run" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Nike React Infinity Run" data-price="65000" data-image="assets/chaussures/nike react infinity run/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Nike</span>
+                        <h3 class="sneaker-name">React Infinity Run</h3>
+                        <div class="sneaker-price">65 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Air Jordan IV -->
+                <article class="sneaker-card" data-category="jordan nike" data-price="85000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag">HOT</span>
+                        <img src="assets/chaussures/nike air jordan IV multi color/cover.jpg" alt="Air Jordan IV" class="img-1">
+                        <img src="assets/chaussures/nike air jordan IV multi color/1.jpg" alt="Air Jordan IV" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Air Jordan IV Multicolor" data-price="85000" data-image="assets/chaussures/nike air jordan IV multi color/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Jordan</span>
+                        <h3 class="sneaker-name">Air Jordan IV Multicolor</h3>
+                        <div class="sneaker-price">85 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Adidas Samba Noir -->
+                <article class="sneaker-card" data-category="adidas" data-price="48000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag">HOT</span>
+                        <img src="assets/chaussures/Basket addidas samba/cover.jpg" alt="Adidas Samba" class="img-1">
+                        <img src="assets/chaussures/Basket addidas samba/noir/1.jpg" alt="Adidas Samba" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Adidas Samba OG Noir" data-price="48000" data-image="assets/chaussures/Basket addidas samba/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Adidas</span>
+                        <h3 class="sneaker-name">Samba OG Noir</h3>
+                        <div class="sneaker-price">48 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Adidas Samba Blanc -->
+                <article class="sneaker-card" data-category="adidas" data-price="48000">
+                    <div class="sneaker-image">
+                        <img src="assets/chaussures/Basket addidas samba/blanc/cover.jpg" alt="Adidas Samba Blanc" class="img-1">
+                        <img src="assets/chaussures/Basket addidas samba/blanc/1.jpg" alt="Adidas Samba Blanc" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Adidas Samba OG Blanc" data-price="48000" data-image="assets/chaussures/Basket addidas samba/blanc/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Adidas</span>
+                        <h3 class="sneaker-name">Samba OG Blanc</h3>
+                        <div class="sneaker-price">48 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Adidas Equipment -->
+                <article class="sneaker-card" data-category="adidas" data-price="55000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag sport">SPORT</span>
+                        <img src="assets/chaussures/adidas equipment/cover.jpg" alt="Adidas Equipment" class="img-1">
+                        <img src="assets/chaussures/adidas equipment/1.jpg" alt="Adidas Equipment" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Adidas Equipment" data-price="55000" data-image="assets/chaussures/adidas equipment/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Adidas</span>
+                        <h3 class="sneaker-name">Equipment Running</h3>
+                        <div class="sneaker-price">55 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- New Balance 530 -->
+                <article class="sneaker-card" data-category="newbalance" data-price="58000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag new">NEW</span>
+                        <img src="assets/chaussures/new balance 530/1.jpg" alt="New Balance 530" class="img-1">
+                        <img src="assets/chaussures/new balance 530/2.jpg" alt="New Balance 530" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="New Balance 530" data-price="58000" data-image="assets/chaussures/new balance 530/1.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">New Balance</span>
+                        <h3 class="sneaker-name">530 Classic</h3>
+                        <div class="sneaker-price">58 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- New Balance 550 -->
+                <article class="sneaker-card" data-category="newbalance" data-price="62000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag">HOT</span>
+                        <img src="assets/chaussures/new balance 550/cover.jpg" alt="New Balance 550" class="img-1">
+                        <img src="assets/chaussures/new balance 550/1.jpg" alt="New Balance 550" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="New Balance 550" data-price="62000" data-image="assets/chaussures/new balance 550/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">New Balance</span>
+                        <h3 class="sneaker-name">550 White Green</h3>
+                        <div class="sneaker-price">62 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- New Balance Women 327 Blanc -->
+                <article class="sneaker-card" data-category="newbalance" data-price="54000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag women">FEMME</span>
+                        <img src="assets/chaussures/new balance women 327/blanc/cover.jpg" alt="New Balance 327" class="img-1">
+                        <img src="assets/chaussures/new balance women 327/blanc/1.jpg" alt="New Balance 327" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="New Balance 327 Women Blanc" data-price="54000" data-image="assets/chaussures/new balance women 327/blanc/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">New Balance</span>
+                        <h3 class="sneaker-name">327 Women Blanc</h3>
+                        <div class="sneaker-price">54 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- New Balance Women 327 Noir -->
+                <article class="sneaker-card" data-category="newbalance" data-price="54000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag women">FEMME</span>
+                        <img src="assets/chaussures/new balance women 327/noir/cover.jpg" alt="New Balance 327 Noir" class="img-1">
+                        <img src="assets/chaussures/new balance women 327/noir/1.jpg" alt="New Balance 327 Noir" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="New Balance 327 Women Noir" data-price="54000" data-image="assets/chaussures/new balance women 327/noir/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">New Balance</span>
+                        <h3 class="sneaker-name">327 Women Noir</h3>
+                        <div class="sneaker-price">54 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Loewe Flow Runner -->
+                <article class="sneaker-card" data-category="other" data-price="125000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag luxury">LUXURY</span>
+                        <img src="assets/chaussures/basket loewe/cover.jpg" alt="Loewe Flow Runner" class="img-1">
+                        <img src="assets/chaussures/basket loewe/loewe blanc/1.jpg" alt="Loewe Flow Runner" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Loewe Flow Runner" data-price="125000" data-image="assets/chaussures/basket loewe/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Loewe</span>
+                        <h3 class="sneaker-name">Flow Runner</h3>
+                        <div class="sneaker-price">125 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- On Cloud X3 -->
+                <article class="sneaker-card" data-category="other" data-price="78000">
+                    <div class="sneaker-image">
+                        <span class="sneaker-tag sport">SPORT</span>
+                        <img src="assets/chaussures/sport on cloud x3 homme/cover.jpg" alt="On Cloud X3" class="img-1">
+                        <img src="assets/chaussures/sport on cloud x3 homme/1.jpg" alt="On Cloud X3" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="On Cloud X3" data-price="78000" data-image="assets/chaussures/sport on cloud x3 homme/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">On Running</span>
+                        <h3 class="sneaker-name">Cloud X3</h3>
+                        <div class="sneaker-price">78 000 FCFA</div>
+                    </div>
+                </article>
+
+                <!-- Skechers -->
+                <article class="sneaker-card" data-category="other" data-price="35000">
+                    <div class="sneaker-image">
+                        <img src="assets/chaussures/sketchers/cover.jpg" alt="Skechers" class="img-1">
+                        <img src="assets/chaussures/sketchers/1.jpg" alt="Skechers" class="img-2">
+                        <div class="sneaker-actions">
+                            <button class="action-icon quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-icon add-to-cart" data-product="Skechers Go Walk" data-price="35000" data-image="assets/chaussures/sketchers/cover.jpg">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sneaker-info">
+                        <span class="sneaker-brand">Skechers</span>
+                        <h3 class="sneaker-name">Go Walk Comfort</h3>
+                        <div class="sneaker-price">35 000 FCFA</div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="assets/logo.jpg" alt="FitForce" class="footer-logo">
+                        <p>Votre destination premium pour le streetwear et sportswear à Abidjan.</p>
+                        <div class="footer-socials">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Boutique</h4>
+                        <a href="sold-out.html">Collection Exclusive</a>
+                        <a href="chaussures.html">Sneakers</a>
+                        <a href="vetements.html">Vêtements</a>
+                        <a href="vetements.html#vestes">Vestes</a>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Informations</h4>
+                        <a href="#">À propos</a>
+                        <a href="#">Livraison</a>
+                        <a href="#">Retours</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Zone 4, Rue Paul Langevin, Abidjan</p>
+                        <p><i class="fas fa-phone"></i> +225 07 XX XX XX XX</p>
+                        <p><i class="fas fa-envelope"></i> contact@fitforce.ci</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 FitForce. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        <i class="fas fa-check-circle"></i>
+        <span>Produit ajouté au panier</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

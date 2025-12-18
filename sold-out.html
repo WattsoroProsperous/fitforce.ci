@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection Exclusive | FitForce</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="page-sold-out">
+    <!-- Cursor Custom -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Header -->
+    <header class="header header-dark" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="FitForce">
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-text">Accueil</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="sold-out.html" class="nav-link active">
+                    <span class="nav-text">Exclusif</span>
+                    <span class="nav-badge">HOT</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="chaussures.html" class="nav-link">
+                    <span class="nav-text">Sneakers</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="vetements.html" class="nav-link">
+                    <span class="nav-text">Vêtements</span>
+                    <span class="nav-indicator"></span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn" id="searchToggle">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="panier.html" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="menu-btn" id="menuBtn">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <nav class="mobile-nav">
+                <a href="index.html" class="mobile-nav-link">Accueil</a>
+                <a href="sold-out.html" class="mobile-nav-link active">
+                    Exclusif <span class="hot-tag">HOT</span>
+                </a>
+                <a href="chaussures.html" class="mobile-nav-link">Sneakers</a>
+                <a href="vetements.html" class="mobile-nav-link">Vêtements</a>
+            </nav>
+            <div class="mobile-menu-footer">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p>Zone 4, Rue Paul Langevin<br>Abidjan, Côte d'Ivoire</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-content">
+            <button class="search-close" id="searchClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Rechercher</h2>
+            <div class="search-input-wrapper">
+                <input type="text" placeholder="Que cherchez-vous ?" id="searchInput">
+                <button class="search-submit"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero sold-out-hero">
+        <div class="page-hero-bg">
+            <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg" alt="FitForce">
+        </div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <div class="page-breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span>/</span>
+                <span>Collection Exclusive</span>
+            </div>
+            <h1 class="page-title">
+                <span class="title-label">FitForce</span>
+                Collection <span class="gradient">Exclusive</span>
+            </h1>
+            <p class="page-desc">Notre collection signature. Design unique, qualité premium. Quantités très limitées.</p>
+            <div class="page-hero-price">
+                <span class="price-badge">À partir de</span>
+                <span class="price-amount">80 000 FCFA</span>
+            </div>
+        </div>
+        <div class="page-hero-scroll">
+            <span>Découvrir</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <div class="filter-bar">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Tous</button>
+                <button class="filter-tab" data-filter="homme">Homme</button>
+                <button class="filter-tab" data-filter="femme">Femme</button>
+                <button class="filter-tab" data-filter="legging">Legging</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Grid -->
+    <section class="section products-page-section">
+        <div class="container">
+            <div class="products-page-grid" id="productsGrid">
+
+                <!-- HOMME - Complet Un -->
+                <article class="product-card-large" data-category="homme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg" alt="FitForce Homme" id="gallery1-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit ForceVotre boutique incontournable située en Zone 4, rue Paul Langevin, j (5).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit ForceVotre boutique incontournable située en Zone 4, rue Paul Langevin, j (5).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (6).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (6).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge">FITFORCE EXCLUSIVE</span>
+                        <span class="product-category">Homme</span>
+                        <h2 class="product-title">Survêtement FitForce Noir</h2>
+                        <p class="product-description">Survêtement premium de notre collection signature. Coupe moderne, tissu respirant de haute qualité. Parfait pour le sport et le lifestyle.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Tissu premium respirant</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Coupe moderne ajustée</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Design exclusif FitForce</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                                <button class="size-btn">XL</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Survêtement FitForce Noir" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet un/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (4).jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressé par le Survêtement FitForce Noir" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- HOMME - Complet Deux -->
+                <article class="product-card-large" data-category="homme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (7).jpg" alt="FitForce Homme" id="gallery2-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (7).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (7).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (8).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (8).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (9).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (9).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge">FITFORCE EXCLUSIVE</span>
+                        <span class="product-category">Homme</span>
+                        <h2 class="product-title">Survêtement FitForce Gris</h2>
+                        <p class="product-description">Le survêtement iconique FitForce dans une teinte grise élégante. Confort optimal et style streetwear assumé.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Tissu premium respirant</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Coupe moderne ajustée</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Design exclusif FitForce</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                                <button class="size-btn">XL</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Survêtement FitForce Gris" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet deux/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (7).jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressé par le Survêtement FitForce Gris" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- HOMME - Complet Trois -->
+                <article class="product-card-large" data-category="homme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa.jpg" alt="FitForce Homme" id="gallery3-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa.jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa.jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa (1).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa (1).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa (2).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa (2).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge">NOUVELLE COLLECTION 2025</span>
+                        <span class="product-category">Homme</span>
+                        <h2 class="product-title">Survêtement FitForce 2025</h2>
+                        <p class="product-description">La nouvelle collection 2025 est arrivée! Design innovant et matériaux de dernière génération pour un confort inégalé.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Nouvelle collection 2025</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Matériaux innovants</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Édition limitée</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                                <button class="size-btn">XL</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Survêtement FitForce 2025" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/fit force homme/complet trois/Faites briller votre style sportif en 2025 avec Fit Force ! Envie d'allier tendance et performa.jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressé par le Survêtement FitForce 2025" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- FEMME - Complet Bleu -->
+                <article class="product-card-large" data-category="femme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !.jpg" alt="FitForce Femme" id="gallery4-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !.jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !.jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !  (1).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !  (1).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !  (2).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !  (2).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge women">FITFORCE FEMME</span>
+                        <span class="product-category">Femme</span>
+                        <h2 class="product-title">Ensemble Sport Bleu</h2>
+                        <p class="product-description">L'ensemble sport parfait pour les femmes actives. Coupe flatteuse, tissu stretch confortable. Idéal pour le fitness et le quotidien.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Tissu stretch confortable</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Coupe flatteuse</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Design féminin élégant</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">XS</button>
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Ensemble Sport Bleu Femme" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet bleu/FIT FORCE TOMBOLA Célébrez Noël avec nous et tentez de remporter des cadeaux incroyables !.jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressée par l'Ensemble Sport Bleu Femme" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- FEMME - Complet Blanc -->
+                <article class="product-card-large" data-category="femme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙.jpg" alt="FitForce Femme Blanc" id="gallery5-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙.jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙.jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (1).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (1).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (2).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (2).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (3).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙 (3).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge women">FITFORCE FEMME</span>
+                        <span class="product-category">Femme</span>
+                        <h2 class="product-title">Ensemble ALO Blanc</h2>
+                        <p class="product-description">L'ensemble ALO en blanc immaculé. Élégance et performance réunies. Parfait pour le yoga, le pilates ou une sortie casual chic.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Tissu premium ALO</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Maintien optimal</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Look élégant</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">XS</button>
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Ensemble ALO Blanc Femme" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/fit force femme/complet blanc/ALO Jour et Nuit! 🇨🇮 — tenues sport, sneakers et essentiels pour femmes, hommes et enfants. 🕙.jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressée par l'Ensemble ALO Blanc Femme" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- LEGGING - Complet Rose -->
+                <article class="product-card-large" data-category="legging femme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf.jpg" alt="Legging Rose" id="gallery6-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf.jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf.jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf (1).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf (1).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf (2).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf (2).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf (3).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf (3).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge legging">LEGGING SET</span>
+                        <span class="product-category">Femme - Legging</span>
+                        <h2 class="product-title">Ensemble Legging Rose</h2>
+                        <p class="product-description">L'ensemble legging tendance en rose. Brassière assortie et legging taille haute. Parfait pour sublimer votre silhouette pendant vos entraînements.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Legging taille haute</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Brassière incluse</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Effet gainant</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">XS</button>
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Ensemble Legging Rose" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet rose/Faites briller votre style sportif ce Noël avec Fit Force ! Envie d'allier tendance et perf.jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressée par l'Ensemble Legging Rose" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- LEGGING - Complet Bleu -->
+                <article class="product-card-large" data-category="legging femme">
+                    <div class="product-gallery">
+                        <div class="gallery-main">
+                            <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j.jpg" alt="Legging Bleu" id="gallery7-main">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <button class="thumb active" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j.jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j.jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (1).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (1).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (2).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (2).jpg" alt="">
+                            </button>
+                            <button class="thumb" data-src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (3).jpg">
+                                <img src="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j (3).jpg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-badge legging">LEGGING SET</span>
+                        <span class="product-category">Femme - Legging</span>
+                        <h2 class="product-title">Ensemble Legging Bleu</h2>
+                        <p class="product-description">L'ensemble legging en bleu profond. Élégant et performant. Le set parfait pour vos séances de sport ou vos sorties casual.</p>
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Legging taille haute</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Brassière incluse</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check"></i>
+                                <span>Tissu anti-transpiration</span>
+                            </div>
+                        </div>
+                        <div class="product-price-box">
+                            <span class="price">80 000 FCFA</span>
+                        </div>
+                        <div class="product-sizes">
+                            <span class="size-label">Tailles disponibles:</span>
+                            <div class="sizes">
+                                <button class="size-btn">XS</button>
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="Ensemble Legging Bleu" data-price="80000" data-image="assets/sold out a partir de 80 mille franc cfa/complet legging femme/complet bleu/Bienvenue chez Fit Force Votre boutique incontournable située en Zone 4, rue Paul Langevin, j.jpg">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Ajouter au panier</span>
+                        </button>
+                        <a href="https://wa.me/22507XXXXXXXX?text=Je suis intéressée par l'Ensemble Legging Bleu" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Commander via WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <img src="assets/logo.jpg" alt="FitForce" class="footer-logo">
+                        <p>Votre destination premium pour le streetwear et sportswear à Abidjan.</p>
+                        <div class="footer-socials">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Boutique</h4>
+                        <a href="sold-out.html">Collection Exclusive</a>
+                        <a href="chaussures.html">Sneakers</a>
+                        <a href="vetements.html">Vêtements</a>
+                        <a href="vetements.html#vestes">Vestes</a>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Informations</h4>
+                        <a href="#">À propos</a>
+                        <a href="#">Livraison</a>
+                        <a href="#">Retours</a>
+                        <a href="#">FAQ</a>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h4>Contact</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Zone 4, Rue Paul Langevin, Abidjan</p>
+                        <p><i class="fas fa-phone"></i> +225 07 XX XX XX XX</p>
+                        <p><i class="fas fa-envelope"></i> contact@fitforce.ci</p>
+                        <p><i class="fas fa-clock"></i> Lun - Sam: 9h - 20h</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 FitForce. Tous droits réservés.</p>
+                <div class="payment-icons">
+                    <i class="fas fa-credit-card"></i>
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Mobile Money</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        <i class="fas fa-check-circle"></i>
+        <span>Produit ajouté au panier</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

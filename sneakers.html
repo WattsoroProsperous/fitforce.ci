@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers | FITFORCE</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="assets/logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header scrolled" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="FITFORCE">
+                <span>FITFORCE</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="collection.html" class="nav-link">
+                    Collection
+                    <span class="nav-badge">NEW</span>
+                </a>
+                <a href="sneakers.html" class="nav-link active">Sneakers</a>
+                <a href="vetements.html" class="nav-link">Vêtements</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle" id="cartToggle">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-link">Accueil</a>
+            <a href="collection.html" class="mobile-link">Collection <span class="badge">NEW</span></a>
+            <a href="sneakers.html" class="mobile-link active">Sneakers</a>
+            <a href="vetements.html" class="mobile-link">Vêtements</a>
+        </nav>
+        <div class="mobile-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/2250700000000"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Collection</span>
+                <h1 class="section-title">Sneakers</h1>
+                <p class="section-desc">Notre sélection de sneakers premium pour homme et femme. Des modèles iconiques aux dernières tendances.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Tous</button>
+                <button class="filter-tab" data-filter="nike">Nike</button>
+                <button class="filter-tab" data-filter="adidas">Adidas</button>
+                <button class="filter-tab" data-filter="new balance">New Balance</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+
+            <!-- Nike Air Force 1 -->
+            <article class="product-card" data-category="nike"
+                data-product="Nike Air Force 1"
+                data-price="45000"
+                data-category-label="Nike"
+                data-desc="La légendaire Nike Air Force 1. Un classique intemporel du streetwear. Confort et style assurés."
+                data-images='["assets/chaussures/nike airforce/cover.jpg","assets/chaussures/nike airforce/1.jpg","assets/chaussures/nike airforce/2.jpg"]'
+                data-sizes='["39","40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/nike airforce/cover.jpg" alt="Nike Air Force 1">
+                    <span class="product-badge">Bestseller</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Nike Air Force 1</h3>
+                    <p class="product-price">45 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Nike Dunk Low Noir -->
+            <article class="product-card" data-category="nike"
+                data-product="Nike Dunk Low Noir"
+                data-price="55000"
+                data-category-label="Nike"
+                data-desc="La Nike Dunk Low en version noire. Le modèle streetwear par excellence."
+                data-images='["assets/chaussures/nice dunk low/noir/cover.jpg","assets/chaussures/nice dunk low/noir/1.jpg","assets/chaussures/nice dunk low/noir/2.png"]'
+                data-sizes='["39","40","41","42","43","44"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/nice dunk low/noir/cover.jpg" alt="Nike Dunk Low Noir">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Nike Dunk Low Noir</h3>
+                    <p class="product-price">55 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Nike Dunk Low Rose -->
+            <article class="product-card" data-category="nike"
+                data-product="Nike Dunk Low Rose"
+                data-price="55000"
+                data-category-label="Nike"
+                data-desc="La Nike Dunk Low en rose pastel. Le modèle tendance pour femmes."
+                data-images='["assets/chaussures/nice dunk low/rose/cover.jpg","assets/chaussures/nice dunk low/rose/r1.jpg","assets/chaussures/nice dunk low/rose/2.jpg"]'
+                data-sizes='["36","37","38","39","40","41"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/nice dunk low/rose/cover.jpg" alt="Nike Dunk Low Rose">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Nike Dunk Low Rose</h3>
+                    <p class="product-price">55 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Nike Air Jordan IV -->
+            <article class="product-card" data-category="nike"
+                data-product="Nike Air Jordan IV"
+                data-price="85000"
+                data-category-label="Nike"
+                data-desc="La mythique Air Jordan IV en édition multicolore. Un must-have pour les collectionneurs."
+                data-images='["assets/chaussures/nike air jordan IV multi color/cover.jpg","assets/chaussures/nike air jordan IV multi color/1.jpg","assets/chaussures/nike air jordan IV multi color/2.jpg","assets/chaussures/nike air jordan IV multi color/3.jpg","assets/chaussures/nike air jordan IV multi color/4.jpg"]'
+                data-sizes='["40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/nike air jordan IV multi color/cover.jpg" alt="Nike Air Jordan IV">
+                    <span class="product-badge new">Premium</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Nike Air Jordan IV</h3>
+                    <p class="product-price">85 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Nike React Infinity Run Noir -->
+            <article class="product-card" data-category="nike"
+                data-product="Nike React Infinity Run Noir"
+                data-price="65000"
+                data-category-label="Nike"
+                data-desc="Chaussure de running haute performance. Amorti React pour un confort maximal."
+                data-images='["assets/chaussures/nike react infinity run/noir/cover.jpg","assets/chaussures/nike react infinity run/noir/1.jpg","assets/chaussures/nike react infinity run/noir/2.jpg"]'
+                data-sizes='["40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/nike react infinity run/noir/cover.jpg" alt="Nike React Infinity Run">
+                    <span class="product-badge">Running</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Nike React Infinity Run</h3>
+                    <p class="product-price">65 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Adidas Samba Noir -->
+            <article class="product-card" data-category="adidas"
+                data-product="Adidas Samba Noir"
+                data-price="50000"
+                data-category-label="Adidas"
+                data-desc="L'iconique Adidas Samba en noir. Un classique intemporel."
+                data-images='["assets/chaussures/Basket addidas samba/noir/cover.jpg","assets/chaussures/Basket addidas samba/noir/1.jpg","assets/chaussures/Basket addidas samba/noir/2.jpg"]'
+                data-sizes='["39","40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/Basket addidas samba/noir/cover.jpg" alt="Adidas Samba Noir">
+                    <span class="product-badge">Trending</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Adidas</span>
+                    <h3 class="product-name">Adidas Samba Noir</h3>
+                    <p class="product-price">50 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Adidas Samba Blanc -->
+            <article class="product-card" data-category="adidas"
+                data-product="Adidas Samba Blanc"
+                data-price="50000"
+                data-category-label="Adidas"
+                data-desc="L'iconique Adidas Samba en blanc. Un classique intemporel."
+                data-images='["assets/chaussures/Basket addidas samba/blanc/cover.jpg","assets/chaussures/Basket addidas samba/blanc/1.jpg","assets/chaussures/Basket addidas samba/blanc/2.jpg"]'
+                data-sizes='["39","40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/Basket addidas samba/blanc/cover.jpg" alt="Adidas Samba Blanc">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Adidas</span>
+                    <h3 class="product-name">Adidas Samba Blanc</h3>
+                    <p class="product-price">50 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Adidas Equipment -->
+            <article class="product-card" data-category="adidas"
+                data-product="Adidas Equipment"
+                data-price="55000"
+                data-category-label="Adidas"
+                data-desc="Adidas Equipment - Design rétro et confort moderne. Un modèle running revisité."
+                data-images='["assets/chaussures/adidas equipment/cover.jpg","assets/chaussures/adidas equipment/1.jpg","assets/chaussures/adidas equipment/2.jpg"]'
+                data-sizes='["40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/adidas equipment/cover.jpg" alt="Adidas Equipment">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Adidas</span>
+                    <h3 class="product-name">Adidas Equipment</h3>
+                    <p class="product-price">55 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- New Balance 530 -->
+            <article class="product-card" data-category="new balance"
+                data-product="New Balance 530"
+                data-price="55000"
+                data-category-label="New Balance"
+                data-desc="La New Balance 530 au design chunky rétro. Un modèle tendance et confortable."
+                data-images='["assets/chaussures/new balance 530/1.jpg","assets/chaussures/new balance 530/2.jpg","assets/chaussures/new balance 530/3.jpg","assets/chaussures/new balance 530/4.jpg"]'
+                data-sizes='["39","40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/new balance 530/1.jpg" alt="New Balance 530">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">New Balance</span>
+                    <h3 class="product-name">New Balance 530</h3>
+                    <p class="product-price">55 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- New Balance 550 -->
+            <article class="product-card" data-category="new balance"
+                data-product="New Balance 550"
+                data-price="60000"
+                data-category-label="New Balance"
+                data-desc="La New Balance 550. Un modèle basketball revisité pour le streetwear."
+                data-images='["assets/chaussures/new balance 550/cover.jpg","assets/chaussures/new balance 550/1.jpg","assets/chaussures/new balance 550/2.jpg"]'
+                data-sizes='["39","40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/new balance 550/cover.jpg" alt="New Balance 550">
+                    <span class="product-badge">Hot</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">New Balance</span>
+                    <h3 class="product-name">New Balance 550</h3>
+                    <p class="product-price">60 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- New Balance 327 Blanc -->
+            <article class="product-card" data-category="new balance"
+                data-product="New Balance 327 Blanc"
+                data-price="50000"
+                data-category-label="New Balance"
+                data-desc="La New Balance 327 pour femmes en blanc. Design rétro-futuriste."
+                data-images='["assets/chaussures/new balance women 327/blanc/cover.jpg","assets/chaussures/new balance women 327/blanc/1.jpg","assets/chaussures/new balance women 327/blanc/2.jpg"]'
+                data-sizes='["36","37","38","39","40","41"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/new balance women 327/blanc/cover.jpg" alt="New Balance 327 Blanc">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">New Balance</span>
+                    <h3 class="product-name">New Balance 327 Blanc</h3>
+                    <p class="product-price">50 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- New Balance 327 Noir -->
+            <article class="product-card" data-category="new balance"
+                data-product="New Balance 327 Noir"
+                data-price="50000"
+                data-category-label="New Balance"
+                data-desc="La New Balance 327 pour femmes en noir. Design rétro-futuriste."
+                data-images='["assets/chaussures/new balance women 327/noir/cover.jpg","assets/chaussures/new balance women 327/noir/1.jpg","assets/chaussures/new balance women 327/noir/2.jpg"]'
+                data-sizes='["36","37","38","39","40","41"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/new balance women 327/noir/cover.jpg" alt="New Balance 327 Noir">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">New Balance</span>
+                    <h3 class="product-name">New Balance 327 Noir</h3>
+                    <p class="product-price">50 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Loewe Blanc -->
+            <article class="product-card" data-category="autre"
+                data-product="Basket Loewe Blanc"
+                data-price="95000"
+                data-category-label="Loewe"
+                data-desc="Sneakers de luxe Loewe en cuir blanc. Design minimaliste haut de gamme."
+                data-images='["assets/chaussures/basket loewe/cover.jpg","assets/chaussures/basket loewe/loewe blanc/1.jpg","assets/chaussures/basket loewe/loewe blanc/2.jpg"]'
+                data-sizes='["39","40","41","42","43","44"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/basket loewe/cover.jpg" alt="Basket Loewe Blanc">
+                    <span class="product-badge new">Luxe</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Loewe</span>
+                    <h3 class="product-name">Basket Loewe Blanc</h3>
+                    <p class="product-price">95 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- On Cloud X3 -->
+            <article class="product-card" data-category="autre"
+                data-product="On Cloud X3"
+                data-price="75000"
+                data-category-label="On"
+                data-desc="La On Cloud X3 - Performance running suisse. Légèreté et réactivité maximales."
+                data-images='["assets/chaussures/sport on cloud x3 homme/cover.jpg","assets/chaussures/sport on cloud x3 homme/1.jpg","assets/chaussures/sport on cloud x3 homme/2.jpg"]'
+                data-sizes='["40","41","42","43","44","45"]'>
+                <div class="product-image">
+                    <img src="assets/chaussures/sport on cloud x3 homme/cover.jpg" alt="On Cloud X3">
+                    <span class="product-badge">Running</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">On</span>
+                    <h3 class="product-name">On Cloud X3</h3>
+                    <p class="product-price">75 000 FCFA</p>
+                </div>
+            </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title" style="color: white;">Vous ne trouvez pas votre taille?</h2>
+                <p class="section-desc">Contactez-nous sur WhatsApp, nous pouvons commander votre modèle</p>
+            </div>
+            <div class="section-footer">
+                <a href="https://wa.me/2250700000000" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    Contactez-nous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/logo.jpg" alt="FITFORCE">
+                        <span>FITFORCE</span>
+                    </div>
+                    <p>Streetwear & Sportswear Premium à Abidjan. Zone 4, Rue Paul Langevin, Côte d'Ivoire.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/2250700000000"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="index.html">Accueil</a>
+                    <a href="collection.html">Collection</a>
+                    <a href="sneakers.html">Sneakers</a>
+                    <a href="vetements.html">Vêtements</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="tel:+2250700000000">+225 07 00 00 00 00</a>
+                    <a href="https://wa.me/2250700000000">WhatsApp</a>
+                    <a href="https://instagram.com/fitforce">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FITFORCE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content">
+                <div class="modal-gallery">
+                    <div class="gallery-main">
+                        <img id="modalMainImage" src="" alt="">
+                    </div>
+                    <div class="gallery-thumbs" id="modalThumbs"></div>
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="modal-sizes">
+                        <label>Pointure</label>
+                        <div class="sizes-list" id="modalSizes"></div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-full" id="addToCartBtn">
+                            <i class="fas fa-shopping-bag"></i>
+                            Ajouter au panier
+                        </button>
+                        <a href="#" class="btn btn-whatsapp btn-full" id="whatsappBtn">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Votre Panier</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Votre panier est vide</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">0 FCFA</strong>
+            </div>
+            <a href="#" class="btn btn-whatsapp btn-full" id="checkoutBtn">
+                <i class="fab fa-whatsapp"></i>
+                Commander via WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produit ajouté au panier</span>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

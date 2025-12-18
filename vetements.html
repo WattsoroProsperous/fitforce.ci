@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vêtements | FITFORCE</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="assets/logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header scrolled" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="FITFORCE">
+                <span>FITFORCE</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="collection.html" class="nav-link">
+                    Collection
+                    <span class="nav-badge">NEW</span>
+                </a>
+                <a href="sneakers.html" class="nav-link">Sneakers</a>
+                <a href="vetements.html" class="nav-link active">Vêtements</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-toggle" id="cartToggle">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-link">Accueil</a>
+            <a href="collection.html" class="mobile-link">Collection <span class="badge">NEW</span></a>
+            <a href="sneakers.html" class="mobile-link">Sneakers</a>
+            <a href="vetements.html" class="mobile-link active">Vêtements</a>
+        </nav>
+        <div class="mobile-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/2250700000000"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Collection</span>
+                <h1 class="section-title">Vêtements</h1>
+                <p class="section-desc">Sportswear et streetwear premium pour homme et femme. T-shirts, survêtements, shorts et plus.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Tous</button>
+                <button class="filter-tab" data-filter="homme">Homme</button>
+                <button class="filter-tab" data-filter="femme">Femme</button>
+                <button class="filter-tab" data-filter="complet">Complets</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+
+            <!-- Veste North Face -->
+            <article class="product-card" data-category="homme"
+                data-product="Veste North Face"
+                data-price="65000"
+                data-category-label="Homme"
+                data-desc="Veste North Face premium. Parfaite pour le sport et le quotidien. Matériaux de qualité."
+                data-images='["assets/veste northface/1.jpg","assets/veste northface/2.jpg","assets/veste northface/3.jpg","assets/veste northface/4.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/veste northface/1.jpg" alt="Veste North Face">
+                    <span class="product-badge">Premium</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">North Face</span>
+                    <h3 class="product-name">Veste North Face</h3>
+                    <p class="product-price">65 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Nike Casual -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Nike Casual"
+                data-price="25000"
+                data-category-label="Homme"
+                data-desc="T-shirt Nike casual wear. Confort quotidien et style streetwear."
+                data-images='["assets/t-shirts sport/Nike Casual wear.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts sport/Nike Casual wear.jpg" alt="T-shirt Nike Casual">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">T-shirt Nike Casual</h3>
+                    <p class="product-price">25 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Adidas Sport -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Adidas Sport"
+                data-price="22000"
+                data-category-label="Homme"
+                data-desc="T-shirt sportswear Adidas. Tissu technique respirant pour le sport."
+                data-images='["assets/t-shirts sport/t-shirt sportswear Adidas pour homme.jpg","assets/t-shirts sport/t-shirt sport adidas.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts sport/t-shirt sportswear Adidas pour homme.jpg" alt="T-shirt Adidas Sport">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Adidas</span>
+                    <h3 class="product-name">T-shirt Adidas Sport</h3>
+                    <p class="product-price">22 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Fear of God -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Fear of God"
+                data-price="45000"
+                data-category-label="Homme"
+                data-desc="T-shirt premium Fear of God. Design minimaliste haut de gamme."
+                data-images='["assets/t-shirts de marque/T-shirts de la marque FEAR OF GOD de haute qualité et design..jpg","assets/t-shirts de marque/FG T-shirts.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts de marque/T-shirts de la marque FEAR OF GOD de haute qualité et design..jpg" alt="T-shirt Fear of God">
+                    <span class="product-badge new">Luxe</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Fear of God</span>
+                    <h3 class="product-name">T-shirt Fear of God</h3>
+                    <p class="product-price">45 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Jordan Vert -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Jordan Vert Lime"
+                data-price="28000"
+                data-category-label="Homme"
+                data-desc="T-shirt Air Jordan en vert lime. Style audacieux et sportif."
+                data-images='["assets/t-shirts de marque/jordan vert lint.png"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts de marque/jordan vert lint.png" alt="T-shirt Jordan Vert">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Jordan</span>
+                    <h3 class="product-name">T-shirt Jordan Vert</h3>
+                    <p class="product-price">28 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Jordan Gris -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Jordan Gris"
+                data-price="28000"
+                data-category-label="Homme"
+                data-desc="T-shirt Air Jordan en gris. Style classique et polyvalent."
+                data-images='["assets/t-shirts de marque/jordan gris.png"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts de marque/jordan gris.png" alt="T-shirt Jordan Gris">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Jordan</span>
+                    <h3 class="product-name">T-shirt Jordan Gris</h3>
+                    <p class="product-price">28 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Nike Classic -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Nike Classic"
+                data-price="25000"
+                data-category-label="Homme"
+                data-desc="T-shirt Nike classique. Un indispensable du vestiaire."
+                data-images='["assets/t-shirts de marque/t-shirt nike 1.jpg","assets/t-shirts de marque/Les t-shirts Nike classiques sont disponiblesdans la boutique.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts de marque/t-shirt nike 1.jpg" alt="T-shirt Nike Classic">
+                    <span class="product-badge">Bestseller</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">T-shirt Nike Classic</h3>
+                    <p class="product-price">25 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Air Jordan -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Air Jordan"
+                data-price="30000"
+                data-category-label="Homme"
+                data-desc="T-shirt Air Jordan authentique. Le style basketball iconique."
+                data-images='["assets/t-shirts de marque/T-shirt Air Jordan en boutique dès maintenant..jpg","assets/t-shirts de marque/Jordans T-shirts  pour hommes.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts de marque/T-shirt Air Jordan en boutique dès maintenant..jpg" alt="T-shirt Air Jordan">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Jordan</span>
+                    <h3 class="product-name">T-shirt Air Jordan</h3>
+                    <p class="product-price">30 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- T-shirt Adidas Style -->
+            <article class="product-card" data-category="homme"
+                data-product="T-shirt Adidas Style"
+                data-price="24000"
+                data-category-label="Homme"
+                data-desc="T-shirt Adidas lifestyle. Confort et style au quotidien."
+                data-images='["assets/t-shirts de marque/Élevez votre style et votre confort avec les T-shirts Adidas..jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/t-shirts de marque/Élevez votre style et votre confort avec les T-shirts Adidas..jpg" alt="T-shirt Adidas Style">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Adidas</span>
+                    <h3 class="product-name">T-shirt Adidas Style</h3>
+                    <p class="product-price">24 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Short Nike -->
+            <article class="product-card" data-category="homme"
+                data-product="Short Nike Sport"
+                data-price="20000"
+                data-category-label="Homme"
+                data-desc="Short Nike sport. Léger et respirant pour vos entraînements."
+                data-images='["assets/shorts sport/short nike.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/shorts sport/short nike.jpg" alt="Short Nike Sport">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Short Nike Sport</h3>
+                    <p class="product-price">20 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Short Adidas -->
+            <article class="product-card" data-category="homme"
+                data-product="Short Adidas"
+                data-price="18000"
+                data-category-label="Homme"
+                data-desc="Short Adidas sport. Confort et liberté de mouvement."
+                data-images='["assets/shorts sport/short adidas.jpg","assets/shorts sport/adidas short 2.jpg","assets/shorts sport/adidas short 3.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/shorts sport/short adidas.jpg" alt="Short Adidas">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Adidas</span>
+                    <h3 class="product-name">Short Adidas</h3>
+                    <p class="product-price">18 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Short Under Armour -->
+            <article class="product-card" data-category="homme"
+                data-product="Short Under Armour"
+                data-price="22000"
+                data-category-label="Homme"
+                data-desc="Short Under Armour performance. Technologie HeatGear pour rester au frais."
+                data-images='["assets/shorts sport/shorts Under Armour.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/shorts sport/shorts Under Armour.jpg" alt="Short Under Armour">
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Under Armour</span>
+                    <h3 class="product-name">Short Under Armour</h3>
+                    <p class="product-price">22 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Complet Jordan -->
+            <article class="product-card" data-category="complet"
+                data-product="Complet Jordan"
+                data-price="55000"
+                data-category-label="Complet"
+                data-desc="Ensemble T-shirt et short Jordan. Le combo parfait pour un look streetwear."
+                data-images='["assets/complets/T-shirts et shorts Jordan disponibles en boutique.jpg","assets/complets/T-shirts et shorts Jordans disponibles en boutique.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/complets/T-shirts et shorts Jordan disponibles en boutique.jpg" alt="Complet Jordan">
+                    <span class="product-badge">Complet</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Complet</span>
+                    <h3 class="product-name">Complet Jordan</h3>
+                    <p class="product-price">55 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Complet Adidas -->
+            <article class="product-card" data-category="complet"
+                data-product="Complet Adidas"
+                data-price="50000"
+                data-category-label="Complet"
+                data-desc="Ensemble T-shirt et short Adidas. Style sport et confort."
+                data-images='["assets/complets/T-shirts et shorts Adidas disponibles en boutique.jpg","assets/complets/Adidas T-shirt et Track pant.jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/complets/T-shirts et shorts Adidas disponibles en boutique.jpg" alt="Complet Adidas">
+                    <span class="product-badge">Complet</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Complet</span>
+                    <h3 class="product-name">Complet Adidas</h3>
+                    <p class="product-price">50 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Survêtement Homme -->
+            <article class="product-card" data-category="complet"
+                data-product="Survêtement Homme"
+                data-price="60000"
+                data-category-label="Complet"
+                data-desc="Survêtement complet pour homme. Gym wear premium pour le training et la relaxation."
+                data-images='["assets/complets/Gym wear - les survêtements pour hommes de FitForce vous couvrent..jpg","assets/complets/Pour le training et la relaxation - nos survêtements pour hommes sont conçus pour les deux..jpg"]'
+                data-sizes='["S","M","L","XL"]'>
+                <div class="product-image">
+                    <img src="assets/complets/Gym wear - les survêtements pour hommes de FitForce vous couvrent..jpg" alt="Survêtement Homme">
+                    <span class="product-badge">Gym</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Survêtement</span>
+                    <h3 class="product-name">Survêtement Homme</h3>
+                    <p class="product-price">60 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Brassière Lululemon -->
+            <article class="product-card" data-category="femme"
+                data-product="Brassière Lululemon"
+                data-price="35000"
+                data-category-label="Femme"
+                data-desc="Brassière Lululemon premium. Support et confort pour le yoga et le fitness."
+                data-images='["assets/soutiens-gorge/Lululemon Tops for women #FitForce #LululemonDM Pour le prixVisite notre boutique !📞 - +225 07 .jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/soutiens-gorge/Lululemon Tops for women #FitForce #LululemonDM Pour le prixVisite notre boutique !📞 - +225 07 .jpg" alt="Brassière Lululemon">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Lululemon</span>
+                    <h3 class="product-name">Brassière Lululemon</h3>
+                    <p class="product-price">35 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Ensemble Nike Femme -->
+            <article class="product-card" data-category="femme"
+                data-product="Ensemble Nike Femme"
+                data-price="55000"
+                data-category-label="Femme"
+                data-desc="Ensemble sport Nike pour femmes. Design moderne et confortable."
+                data-images='["assets/complets/Vêtements de sport Nike pour femmes - conçus pour vous.jpg","assets/complets/Vêtements de sport Nike pour femmes - conçus pour inspirer.jpg","assets/complets/Vêtements de sport Nike pour femmes (2).jpg","assets/complets/Vêtements de sport Nike pour femmes.jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/complets/Vêtements de sport Nike pour femmes - conçus pour vous.jpg" alt="Ensemble Nike Femme">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Nike</span>
+                    <h3 class="product-name">Ensemble Nike Femme</h3>
+                    <p class="product-price">55 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Complet Sport Femme -->
+            <article class="product-card" data-category="femme"
+                data-product="Complet Sport Femme"
+                data-price="50000"
+                data-category-label="Femme"
+                data-desc="Ensemble complet sport pour femmes. Brassière et legging assortis."
+                data-images='["assets/complets/sport femme complet 1.jpg","assets/complets/sport femme complet 2.jpg","assets/complets/sport femme complet 3.jpg","assets/complets/sport femme complet 4.jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/complets/sport femme complet 1.jpg" alt="Complet Sport Femme">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Sport</span>
+                    <h3 class="product-name">Complet Sport Femme</h3>
+                    <p class="product-price">50 000 FCFA</p>
+                </div>
+            </article>
+
+            <!-- Tops Sport Femme -->
+            <article class="product-card" data-category="femme"
+                data-product="Tops Sport Femme"
+                data-price="28000"
+                data-category-label="Femme"
+                data-desc="Tops de sport pour femmes. Plusieurs styles et couleurs disponibles."
+                data-images='["assets/complets/Tops de sport pour femmes.jpg","assets/complets/Tops de sport pour femmes (2).jpg","assets/complets/Tops de sport pour femmes (3).jpg","assets/complets/Tops de sport pour femmes (4).jpg","assets/complets/Tops de sport pour femmes (5).jpg"]'
+                data-sizes='["XS","S","M","L"]'>
+                <div class="product-image">
+                    <img src="assets/complets/Tops de sport pour femmes.jpg" alt="Tops Sport Femme">
+                    <span class="product-badge">Femme</span>
+                    <div class="product-actions">
+                        <button class="product-action" title="Voir">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+                        <button class="product-action" title="Ajouter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Sport</span>
+                    <h3 class="product-name">Tops Sport Femme</h3>
+                    <p class="product-price">28 000 FCFA</p>
+                </div>
+            </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title" style="color: white;">Besoin d'aide pour choisir?</h2>
+                <p class="section-desc">Notre équipe est disponible pour vous conseiller sur WhatsApp</p>
+            </div>
+            <div class="section-footer">
+                <a href="https://wa.me/2250700000000" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    Contactez-nous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/logo.jpg" alt="FITFORCE">
+                        <span>FITFORCE</span>
+                    </div>
+                    <p>Streetwear & Sportswear Premium à Abidjan. Zone 4, Rue Paul Langevin, Côte d'Ivoire.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/2250700000000"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <a href="index.html">Accueil</a>
+                    <a href="collection.html">Collection</a>
+                    <a href="sneakers.html">Sneakers</a>
+                    <a href="vetements.html">Vêtements</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="tel:+2250700000000">+225 07 00 00 00 00</a>
+                    <a href="https://wa.me/2250700000000">WhatsApp</a>
+                    <a href="https://instagram.com/fitforce">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FITFORCE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-content">
+                <div class="modal-gallery">
+                    <div class="gallery-main">
+                        <img id="modalMainImage" src="" alt="">
+                    </div>
+                    <div class="gallery-thumbs" id="modalThumbs"></div>
+                </div>
+                <div class="modal-info">
+                    <span class="modal-category" id="modalCategory"></span>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="modal-sizes">
+                        <label>Taille</label>
+                        <div class="sizes-list" id="modalSizes"></div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary btn-full" id="addToCartBtn">
+                            <i class="fas fa-shopping-bag"></i>
+                            Ajouter au panier
+                        </button>
+                        <a href="#" class="btn btn-whatsapp btn-full" id="whatsappBtn">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Votre Panier</h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Votre panier est vide</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">0 FCFA</strong>
+            </div>
+            <a href="#" class="btn btn-whatsapp btn-full" id="checkoutBtn">
+                <i class="fab fa-whatsapp"></i>
+                Commander via WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produit ajouté au panier</span>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

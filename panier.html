@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier | FitForce</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .cart-page {
+            padding: 120px 0 80px;
+            min-height: 100vh;
+            background: var(--light);
+        }
+
+        .cart-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 1024px) {
+            .cart-container {
+                grid-template-columns: 1fr 400px;
+            }
+        }
+
+        .cart-items-section {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 30px;
+        }
+
+        .cart-header-title {
+            font-family: var(--font-display);
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .cart-header-title span {
+            padding: 4px 12px;
+            background: var(--primary);
+            color: var(--white);
+            font-size: 14px;
+            border-radius: var(--radius-full);
+        }
+
+        .cart-item {
+            display: grid;
+            grid-template-columns: 100px 1fr auto;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--gray-light);
+            align-items: center;
+        }
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .cart-item-image {
+            width: 100px;
+            height: 100px;
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            background: var(--light);
+        }
+
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cart-item-info h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .cart-item-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .cart-item-qty {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .qty-btn {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--gray-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .qty-btn:hover {
+            background: var(--dark);
+            color: var(--white);
+            border-color: var(--dark);
+        }
+
+        .cart-item-qty span {
+            font-weight: 600;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .cart-item-remove {
+            color: var(--gray);
+            font-size: 18px;
+            padding: 10px;
+        }
+
+        .cart-item-remove:hover {
+            color: var(--primary);
+        }
+
+        .cart-empty {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .cart-empty i {
+            font-size: 80px;
+            color: var(--gray-light);
+            margin-bottom: 24px;
+        }
+
+        .cart-empty h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .cart-empty p {
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .cart-summary {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 30px;
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .cart-summary h3 {
+            font-family: var(--font-display);
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        .summary-row:last-of-type {
+            border-bottom: none;
+        }
+
+        .summary-row.total {
+            font-size: 20px;
+            font-weight: 700;
+            padding-top: 20px;
+            margin-top: 10px;
+            border-top: 2px solid var(--dark);
+        }
+
+        .cart-summary .btn {
+            margin-top: 24px;
+        }
+
+        .secure-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+            color: var(--gray);
+            font-size: 13px;
+        }
+
+        .secure-badge i {
+            color: var(--success);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.jpg" alt="FitForce">
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-text">Accueil</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="sold-out.html" class="nav-link">
+                    <span class="nav-text">Exclusif</span>
+                    <span class="nav-badge">HOT</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="chaussures.html" class="nav-link">
+                    <span class="nav-text">Sneakers</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="vetements.html" class="nav-link">
+                    <span class="nav-text">Vêtements</span>
+                    <span class="nav-indicator"></span>
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="panier.html" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="menu-btn" id="menuBtn">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <nav class="mobile-nav">
+                <a href="index.html" class="mobile-nav-link">Accueil</a>
+                <a href="sold-out.html" class="mobile-nav-link">
+                    Exclusif <span class="hot-tag">HOT</span>
+                </a>
+                <a href="chaussures.html" class="mobile-nav-link">Sneakers</a>
+                <a href="vetements.html" class="mobile-nav-link">Vêtements</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Cart Page -->
+    <section class="cart-page">
+        <div class="container">
+            <div class="cart-container">
+                <div class="cart-items-section">
+                    <h2 class="cart-header-title">
+                        Mon Panier
+                        <span id="cartItemCount">0</span>
+                    </h2>
+                    <div id="cartItemsList">
+                        <!-- Cart items will be loaded here -->
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Résumé</h3>
+                    <div class="summary-row">
+                        <span>Sous-total</span>
+                        <span id="subtotal">0 FCFA</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Livraison</span>
+                        <span id="shipping">Gratuite</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="total">0 FCFA</span>
+                    </div>
+                    <a href="https://wa.me/22507XXXXXXXX?text=Je souhaite passer commande sur FitForce" class="btn btn-primary btn-full">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Commander via WhatsApp</span>
+                    </a>
+                    <div class="secure-badge">
+                        <i class="fas fa-lock"></i>
+                        Paiement sécurisé
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 FitForce. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Cart Page Specific JS
+        document.addEventListener('DOMContentLoaded', () => {
+            loadCart();
+            initMobileMenu();
+        });
+
+        function loadCart() {
+            const cartItems = JSON.parse(localStorage.getItem('fitforce-cart')) || [];
+            const container = document.getElementById('cartItemsList');
+            const countEl = document.getElementById('cartItemCount');
+            const cartCountEl = document.getElementById('cartCount');
+            const subtotalEl = document.getElementById('subtotal');
+            const totalEl = document.getElementById('total');
+
+            if (cartItems.length === 0) {
+                container.innerHTML = `
+                    <div class="cart-empty">
+                        <i class="fas fa-shopping-bag"></i>
+                        <h3>Votre panier est vide</h3>
+                        <p>Découvrez notre collection et ajoutez vos articles préférés.</p>
+                        <a href="index.html" class="btn btn-primary">
+                            <span>Continuer mes achats</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                `;
+                countEl.textContent = '0';
+                cartCountEl.textContent = '0';
+                subtotalEl.textContent = '0 FCFA';
+                totalEl.textContent = '0 FCFA';
+                return;
+            }
+
+            const totalItems = cartItems.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cartItems.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            countEl.textContent = totalItems;
+            cartCountEl.textContent = totalItems;
+            subtotalEl.textContent = totalPrice.toLocaleString('fr-FR') + ' FCFA';
+            totalEl.textContent = totalPrice.toLocaleString('fr-FR') + ' FCFA';
+
+            container.innerHTML = cartItems.map((item, index) => `
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="${item.image}" alt="${item.product}">
+                    </div>
+                    <div class="cart-item-info">
+                        <h3>${item.product}</h3>
+                        <div class="cart-item-price">${item.price.toLocaleString('fr-FR')} FCFA</div>
+                        <div class="cart-item-qty">
+                            <button class="qty-btn" onclick="updateQty(${index}, -1)">-</button>
+                            <span>${item.qty}</span>
+                            <button class="qty-btn" onclick="updateQty(${index}, 1)">+</button>
+                        </div>
+                    </div>
+                    <button class="cart-item-remove" onclick="removeItem(${index})">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function updateQty(index, change) {
+            const cartItems = JSON.parse(localStorage.getItem('fitforce-cart')) || [];
+            if (cartItems[index]) {
+                cartItems[index].qty += change;
+                if (cartItems[index].qty <= 0) {
+                    cartItems.splice(index, 1);
+                }
+                localStorage.setItem('fitforce-cart', JSON.stringify(cartItems));
+                loadCart();
+            }
+        }
+
+        function removeItem(index) {
+            const cartItems = JSON.parse(localStorage.getItem('fitforce-cart')) || [];
+            cartItems.splice(index, 1);
+            localStorage.setItem('fitforce-cart', JSON.stringify(cartItems));
+            loadCart();
+        }
+
+        function initMobileMenu() {
+            const menuBtn = document.getElementById('menuBtn');
+            const menu = document.getElementById('mobileMenu');
+
+            if (menuBtn && menu) {
+                menuBtn.addEventListener('click', () => {
+                    menuBtn.classList.toggle('active');
+                    menu.classList.toggle('active');
+                    document.body.style.overflow = menu.classList.contains('active') ? 'hidden' : '';
+                });
+            }
+        }
+    </script>
+</body>
+</html>
